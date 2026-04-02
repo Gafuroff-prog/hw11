@@ -1,0 +1,66 @@
+.sect1{
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+.img1 img{
+    width: 400px;
+    height: 200px;
+}
+.text1 h1{
+    color: blue;
+}
+.text1 a{
+    text-decoration: none;
+    color: blue;
+}
+.sect2{
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+.img2 img{
+    width: 400px;
+}
+.text2 h1{
+    color: blue;
+}
+.text2 a{
+    text-decoration: none;
+    color: blue;
+}
+.textMeal1{
+    text-align: center;
+    padding: 80px;
+}
+.textMeal1 h1{
+    color: blue;
+}
+.cards{
+    display: flex;
+}
+.card1{
+    text-align: center;
+    border: 1px solid gainsboro;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 230px;
+    margin-left: 50px;
+    margin-top: -50px;
+}
+.card1 img{
+    width: 200px;
+}
+.card1 h2{
+    color: blue;
+}
+.btnMore1{
+    background-color: blue;
+    padding: 10px;
+    width: 90px;
+    text-align: center;
+    color: white;
+    font-weight: normal;
+    border-radius: 30px;
+    margin-left: 50px;
+}
